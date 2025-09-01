@@ -1,0 +1,17 @@
+{
+  "creators": [
+    {
+      "name": "Reto Baumgartner",
+      "orcid": "0009-0006-4458-461X",
+      "affiliation": "University of Zurich",
+      "type": "Developer"
+    }
+  ],
+  "title": "Test submission",
+  "version": "0.8.0",
+  "access_right": "open",
+  "keywords": ["zenodo", "test", "editions"],
+  "license": "mit",
+  "upload_type": "software",
+  "language": "eng"
+}
